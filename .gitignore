@@ -1,0 +1,29 @@
+# Xcode & Swift build artifacts
+.build/
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Xcode user-specific state
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad
+*.xccheckout
+*.moved-aside
+
+# macOS Finder & temp files
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Local databases, logs & runtime caches
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.log
+*.csv
